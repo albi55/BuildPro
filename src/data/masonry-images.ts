@@ -1,0 +1,21 @@
+// Gallery images for the /masonry-nj hub and per-town pages.
+export const MASONRY_IMAGES: readonly { src: string; alt: string }[] = [
+  { src: "/images/IMG_1003.JPG", alt: "Stone front entry steps and walkway" },
+  { src: "/images/IMG_1004.JPG", alt: "Natural stone steps close-up" },
+  { src: "/images/IMG_1005.JPG", alt: "Stone steps with paver walkway" },
+  { src: "/images/IMG_3869.jpg", alt: "Concrete steps and walkway construction" },
+  { src: "/images/IMG_3029.jpg", alt: "Front entry steps with metal railings" },
+  { src: "/images/54856876-27df-4b7c-b67d-7b4e8d6c8af1.JPG", alt: "Block foundation construction" },
+  { src: "/images/8bcace8d-06b3-470f-a9c7-38529e497903.JPG", alt: "Foundation block installation" },
+  { src: "/images/b5f0d5a5-ea46-465c-bd88-5d1e9e862b1b.jpg", alt: "Brick home entry construction" },
+  { src: "/images/e7c4e32e-7bb5-4e54-973f-b7bada651860.jpg", alt: "Masonry entry work in progress" },
+  { src: "/images/ea13a4c6-c0ae-4062-a077-da7a079afe25.jpg", alt: "Brick and masonry exterior work" },
+  { src: "/images/chimney-fireplace.jpg", alt: "Custom fireplace and chimney build" },
+  { src: "/images/30fcd752-fe35-49a5-a5ad-bf05c7c3df2e.jpg", alt: "Paver patio with pergola and stone columns" },
+  { src: "/images/abee4b8e-0310-498f-b19d-2bf735b57334.jpg", alt: "Completed paver patio with seating wall" },
+  { src: "/images/cfb7d4c6-3ad6-4f62-93d9-b7845346b384.jpg", alt: "Paver patio under construction" },
+  { src: "/images/IMG_0723.jpg", alt: "Chimney exterior stucco work" },
+  { src: "/images/IMG_0747.jpg", alt: "Chimney repair with scaffolding" },
+  { src: "/images/IMG_2131.jpg", alt: "Completed chimney exterior" },
+  { src: "/images/IMG_2345.jpg", alt: "Chimney work on a tall home" },
+];

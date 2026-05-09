@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Brand colors — derived from the Build Pro logo */
+  --color-navy: #0C1E32;
+  --color-navy-light: #132D4A;
+  --color-navy-dark: #060F1A;
+  --color-blue: #1d4ed8;
+  --color-blue-light: #3b82f6;
+  --color-blue-bright: #60a5fa;
+  --color-blue-hover: #2563eb;
+  --color-cream: #F5F0E8;
+  --color-cream-dark: #E8DFD0;
+  --color-gold: #C8A84E;
+  --color-gold-light: #D4B96A;
+  --color-gold-dark: #A68B3C;
+  --color-white: #ffffff;
+  --color-off-white: #FAFAF8;
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+  --color-green-500: #22c55e;
+  --color-green-600: #16a34a;
+  --font-sans: var(--font-inter);
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  color: var(--color-slate-700);
+  background: var(--color-white);
+  overflow-x: hidden;
+}
+
+section[id] { scroll-margin-top: 80px; }
+
+::selection {
+  background: var(--color-navy);
+  color: white;
+}
+
+/* Smooth lift on hover */
+.lift {
+  transition: transform 0.35s cubic-bezier(.22,.61,.36,1), box-shadow 0.35s cubic-bezier(.22,.61,.36,1);
+}
+.lift:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px -12px rgba(12,30,50,0.18);
+}
+
+/* Gold accent bar */
+.gold-bar {
+  display: inline-block;
+  width: 48px;
+  height: 4px;
+  background: var(--color-gold);
+  border-radius: 2px;
+  margin-bottom: 16px;
+}
+
+/* Glass morphism */
+.glass {
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Divider line */
+.section-divider {
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--color-slate-200), transparent);
+}
+
+/* Consistent focus rings */
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: var(--color-blue) !important;
+  box-shadow: 0 0 0 3px rgba(29,78,216,0.1);
+}

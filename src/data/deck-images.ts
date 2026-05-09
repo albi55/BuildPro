@@ -1,0 +1,21 @@
+// Gallery images for the /decks-nj hub and per-town pages.
+export const DECK_IMAGES: readonly { src: string; alt: string }[] = [
+  { src: "/images/IMG_1433.jpg", alt: "Completed composite deck with cable railings" },
+  { src: "/images/IMG_0790.jpg", alt: "Large deck with gazebo on NJ home" },
+  { src: "/images/IMG_1202.jpg", alt: "Lakefront wood deck installation" },
+  { src: "/images/IMG_1186.jpg", alt: "Pressure-treated deck completion" },
+  { src: "/images/IMG_1199.jpg", alt: "Elevated deck with lattice skirting" },
+  { src: "/images/IMG_1200.jpg", alt: "Multi-level deck with stairs" },
+  { src: "/images/IMG_1395.jpg", alt: "Composite deck with cable railings" },
+  { src: "/images/IMG_5965.jpg", alt: "Waterfront pergola structure" },
+  { src: "/images/IMG_1201.jpg", alt: "Newly built residential deck" },
+  { src: "/images/IMG_1430.jpg", alt: "Composite deck stair detail" },
+  { src: "/images/IMG_0069.jpg", alt: "Completed white flat deck" },
+  { src: "/images/IMG_0582.jpg", alt: "New wood deck completed" },
+  { src: "/images/IMG_1116.jpg", alt: "Deck board replacement in progress" },
+  { src: "/images/IMG_1117.jpg", alt: "Deck stair renovation" },
+  { src: "/images/IMG_1129.jpg", alt: "Full deck replacement in progress" },
+  { src: "/images/IMG_1354.jpg", alt: "Wood retaining wall and deck support" },
+  { src: "/images/904bfd80-1a9c-456e-8bb9-061ba263def4.jpg", alt: "Composite decking installation" },
+  { src: "/images/f5fac442-af40-404a-8e6a-90101aae9dd1.jpg", alt: "Composite deck stairs completed" },
+];
